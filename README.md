@@ -57,6 +57,7 @@ skill-class-25S1020061/
 ├── test_chuyen_lop.py
 ├── README.md
 └── .gitignore
+├── test_app.py
 ```
 
 ## 8. Hướng dẫn chạy chương trình
@@ -77,14 +78,14 @@ python -m unittest discover -v
 
 ## 9. Kết quả kiểm thử
 
-Chương trình có 3 nhóm kiểm thử:
+Chương trình có 4 nhóm kiểm thử:
 
+- `test_app.py`: Kiểm thử tổng thể ứng dụng.
 - `test_dang_ky.py`: Kiểm thử chức năng đăng ký lớp.
 - `test_xem_lop.py`: Kiểm thử chức năng xem lớp và tính học phí.
 - `test_chuyen_lop.py`: Kiểm thử chức năng chuyển lớp.
 
-Kết quả kiểm thử gần nhất: **13/13 kiểm thử thành công**.
-
+Kết quả kiểm thử: 17/17 kiểm thử thành công.
 ## 10. Quản lý phiên bản
 
 Dự án sử dụng Git và GitHub để quản lý mã nguồn.

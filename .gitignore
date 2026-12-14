@@ -3,20 +3,37 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Virtual environment
+# Virtual environments
 venv/
 .venv/
 env/
 ENV/
 
-# Testing
+# Testing and coverage
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
+.tox/
+.nox/
 
-# IDE
+# Type checking and linting
+.mypy_cache/
+.ruff_cache/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# IDE and editor
 .vscode/
 .idea/
 
 # Environment variables
 .env
+.env.*
+
+# Operating system
+.DS_Store
+Thumbs.db

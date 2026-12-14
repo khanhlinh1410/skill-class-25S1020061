@@ -46,19 +46,15 @@ Do đó:
 | L02 | Tiếng Anh giao tiếp | 3 |
 | L03 | Thiết kế đồ họa | 2 |
 
-## 7. Cấu trúc dự án
-
-```text
 skill-class-25S1020061/
 │
 ├── app.py
+├── test_app.py
 ├── test_dang_ky.py
 ├── test_xem_lop.py
 ├── test_chuyen_lop.py
 ├── README.md
 └── .gitignore
-├── test_app.py
-```
 
 ## 8. Hướng dẫn chạy chương trình
 

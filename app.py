@@ -39,7 +39,31 @@ def xem_lop():
     return tong_hoc_phi
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
-    pass
+    lop_cu_obj = None
+    lop_moi_obj = None
+
+    for lop_hoc in lop:
+        if lop_hoc["ma"] == lop_cu:
+            lop_cu_obj = lop_hoc
+        if lop_hoc["ma"] == lop_moi:
+            lop_moi_obj = lop_hoc
+
+    if lop_cu_obj is None or lop_moi_obj is None:
+        return False
+
+    if ma_sv not in lop_cu_obj["ds_sv"]:
+        return False
+
+    if ma_sv in lop_moi_obj["ds_sv"]:
+        return False
+
+    if len(lop_moi_obj["ds_sv"]) >= lop_moi_obj["si_so"]:
+        return False
+
+    lop_cu_obj["ds_sv"].remove(ma_sv)
+    lop_moi_obj["ds_sv"].append(ma_sv)
+
+    return True
 
 
 if __name__ == "__main__":

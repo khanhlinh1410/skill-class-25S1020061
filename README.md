@@ -1,4 +1,4 @@
-# SKILL CLASS – HỆ THỐNG QUẢN LÝ LỚP KỸ NĂNG
+# SKILL-CLASS –25S1020061
 
 ## 1. Thông tin sinh viên
 
